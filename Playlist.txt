@@ -1,8 +1,7 @@
 SONG _ ARTIST 
 ===================================
-Algo - abba
-coroto - abba 
-celebs - Abba 
-croode - Abba
+
 My name - George 
 You are the sunshine - George
+Please come back - George
+What is lige - George
