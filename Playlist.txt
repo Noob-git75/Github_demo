@@ -1,4 +1,3 @@
-HEAD
 Just for the test
 SONG _ ARTIST 
 Algo - abba
