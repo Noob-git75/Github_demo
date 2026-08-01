@@ -19,3 +19,5 @@ NTR - Please
 Mkai - ULR
 murai - Mlk
 mam - kk
+capital = live
+next is = done
