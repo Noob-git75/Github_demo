@@ -1,1 +1,12 @@
+<<<<<<< HEAD
 Just for the test
+=======
+SONG _ ARTIST 
+===================================
+Algo - abba
+coroto - abba 
+Please come on - George 
+Let us live - George
+And it stoned me - Van 
+Caravan _ morris
+>>>>>>> oldies
